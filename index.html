@@ -17,87 +17,91 @@
           <img src="assets/logo.svg" alt="AUI" />
         </div>
 
-        <div class="main-page__character" id="character">
-          <img src="assets/character.png" alt="Alien character" />
+        <div class="main-page__actor-shift" id="actor-shift">
+          <div class="main-page__actor" id="actor" data-dance="moonwalk">
+            <div class="main-page__character" id="character">
+              <img src="assets/character.png" alt="Alien character" />
+            </div>
+
+            <div
+              class="character-eyes main-page__eyes"
+              id="eyes"
+              aria-hidden="true"
+            >
+            <svg
+              class="character-eyes__svg"
+              viewBox="0 0 212 120"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g class="character-eyes__eye character-eyes__eye--left" id="eye-left" filter="url(#eye-glow-left)">
+                <ellipse id="eye-left-ellipse" cx="72" cy="60" rx="14" ry="19" fill="white" />
+              </g>
+              <g class="character-eyes__eye character-eyes__eye--right" id="eye-right" filter="url(#eye-glow-right)">
+                <ellipse id="eye-right-ellipse" cx="140" cy="60" rx="14" ry="19" fill="white" />
+              </g>
+              <defs>
+                <filter
+                  id="eye-glow-left"
+                  x="44"
+                  y="27"
+                  width="56"
+                  height="66"
+                  filterUnits="userSpaceOnUse"
+                  color-interpolation-filters="sRGB"
+                >
+                  <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                  <feColorMatrix
+                    in="SourceAlpha"
+                    type="matrix"
+                    values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                    result="hardAlpha"
+                  />
+                  <feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow" />
+                  <feOffset />
+                  <feGaussianBlur stdDeviation="6" />
+                  <feComposite in2="hardAlpha" operator="out" />
+                  <feColorMatrix
+                    type="matrix"
+                    values="0 0 0 0 0.964706 0 0 0 0 0.937255 0 0 0 0 0.901961 0 0 0 0.7 0"
+                  />
+                  <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow" />
+                  <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape" />
+                </filter>
+                <filter
+                  id="eye-glow-right"
+                  x="112"
+                  y="27"
+                  width="56"
+                  height="66"
+                  filterUnits="userSpaceOnUse"
+                  color-interpolation-filters="sRGB"
+                >
+                  <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                  <feColorMatrix
+                    in="SourceAlpha"
+                    type="matrix"
+                    values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                    result="hardAlpha"
+                  />
+                  <feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow" />
+                  <feOffset />
+                  <feGaussianBlur stdDeviation="6" />
+                  <feComposite in2="hardAlpha" operator="out" />
+                  <feColorMatrix
+                    type="matrix"
+                    values="0 0 0 0 0.964706 0 0 0 0 0.937255 0 0 0 0 0.901961 0 0 0 0.7 0"
+                  />
+                  <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow" />
+                  <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape" />
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          </div>
         </div>
 
-        <div
-          class="character-eyes main-page__eyes"
-          id="eyes"
-          aria-hidden="true"
-        >
-          <svg
-            class="character-eyes__svg"
-            viewBox="0 0 212 120"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <g class="character-eyes__eye character-eyes__eye--left" id="eye-left" filter="url(#eye-glow-left)">
-              <ellipse id="eye-left-ellipse" cx="72" cy="60" rx="14" ry="19" fill="white" />
-            </g>
-            <g class="character-eyes__eye character-eyes__eye--right" id="eye-right" filter="url(#eye-glow-right)">
-              <ellipse id="eye-right-ellipse" cx="140" cy="60" rx="14" ry="19" fill="white" />
-            </g>
-            <defs>
-              <filter
-                id="eye-glow-left"
-                x="44"
-                y="27"
-                width="56"
-                height="66"
-                filterUnits="userSpaceOnUse"
-                color-interpolation-filters="sRGB"
-              >
-                <feFlood flood-opacity="0" result="BackgroundImageFix" />
-                <feColorMatrix
-                  in="SourceAlpha"
-                  type="matrix"
-                  values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                  result="hardAlpha"
-                />
-                <feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow" />
-                <feOffset />
-                <feGaussianBlur stdDeviation="6" />
-                <feComposite in2="hardAlpha" operator="out" />
-                <feColorMatrix
-                  type="matrix"
-                  values="0 0 0 0 0.964706 0 0 0 0 0.937255 0 0 0 0 0.901961 0 0 0 0.7 0"
-                />
-                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow" />
-                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape" />
-              </filter>
-              <filter
-                id="eye-glow-right"
-                x="112"
-                y="27"
-                width="56"
-                height="66"
-                filterUnits="userSpaceOnUse"
-                color-interpolation-filters="sRGB"
-              >
-                <feFlood flood-opacity="0" result="BackgroundImageFix" />
-                <feColorMatrix
-                  in="SourceAlpha"
-                  type="matrix"
-                  values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                  result="hardAlpha"
-                />
-                <feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow" />
-                <feOffset />
-                <feGaussianBlur stdDeviation="6" />
-                <feComposite in2="hardAlpha" operator="out" />
-                <feColorMatrix
-                  type="matrix"
-                  values="0 0 0 0 0.964706 0 0 0 0 0.937255 0 0 0 0 0.901961 0 0 0 0.7 0"
-                />
-                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow" />
-                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape" />
-              </filter>
-            </defs>
-          </svg>
-        </div>
-
-        <button type="button" class="main-page__icon-btn main-page__menu" aria-label="Menu">
+        <button type="button" class="main-page__icon-btn main-page__menu" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu-popup">
           <span class="main-page__hamburger" aria-hidden="true">
             <span></span>
             <span></span>
@@ -105,9 +109,103 @@
           </span>
         </button>
 
-        <button type="button" class="main-page__icon-btn main-page__music" aria-label="Music">
+        <div class="menu-popup" id="menu-popup" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+          <button type="button" class="menu-popup__close" id="menu-close" aria-label="Close">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+
+          <div class="menu-popup__content">
+            <section class="menu-popup__block">
+              <h2 class="menu-popup__heading">Танцы</h2>
+              <ul class="menu-popup__list">
+                <li>
+                  <button type="button" class="menu-popup__link is-selected" data-dance="moonwalk">
+                    <span class="menu-popup__link-label">лунная походка</span>
+                    <span class="menu-popup__badge" aria-hidden="true"></span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="menu-popup__link" data-dance="waltz">
+                    <span class="menu-popup__link-label">вальс</span>
+                    <span class="menu-popup__badge" aria-hidden="true"></span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="menu-popup__link" data-dance="tango">
+                    <span class="menu-popup__link-label">танго</span>
+                    <span class="menu-popup__badge" aria-hidden="true"></span>
+                  </button>
+                </li>
+              </ul>
+            </section>
+
+            <section class="menu-popup__block">
+              <h2 class="menu-popup__heading">Контакты</h2>
+              <ul class="menu-popup__list">
+                <li>
+                  <span class="menu-popup__link menu-popup__link--static">телеграм</span>
+                </li>
+                <li>
+                  <span class="menu-popup__link menu-popup__link--static">инстаграм</span>
+                </li>
+                <li>
+                  <span class="menu-popup__link menu-popup__link--static">пентаграм</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+        <button type="button" class="main-page__icon-btn main-page__music" id="music-btn" aria-label="Music" aria-expanded="false" aria-controls="music-popup">
           <img src="assets/music.svg" alt="" />
         </button>
+
+        <div class="music-popup" id="music-popup" role="dialog" aria-modal="true" aria-label="Music" hidden>
+          <button type="button" class="music-popup__close" id="music-close" aria-label="Close">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+          <div class="music-popup__stage">
+            <div class="music-popup__dancer" id="music-dancer" data-dance="moonwalk">
+              <img class="music-popup__figure" src="assets/character-fit.png" alt="" />
+              <div class="character-eyes music-popup__eyes" id="music-eyes" aria-hidden="true">
+                <svg class="character-eyes__svg" viewBox="0 0 212 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g class="character-eyes__eye character-eyes__eye--left" id="music-eye-left" filter="url(#music-eye-glow-left)">
+                    <ellipse id="music-eye-left-ellipse" cx="72" cy="60" rx="14" ry="19" fill="white" />
+                  </g>
+                  <g class="character-eyes__eye character-eyes__eye--right" id="music-eye-right" filter="url(#music-eye-glow-right)">
+                    <ellipse id="music-eye-right-ellipse" cx="140" cy="60" rx="14" ry="19" fill="white" />
+                  </g>
+                  <defs>
+                    <filter id="music-eye-glow-left" x="40" y="24" width="64" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                      <feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow" />
+                      <feOffset />
+                      <feGaussianBlur stdDeviation="6" />
+                      <feComposite in2="hardAlpha" operator="out" />
+                      <feColorMatrix type="matrix" values="0 0 0 0 0.964706 0 0 0 0 0.937255 0 0 0 0 0.901961 0 0 0 0.7 0" />
+                      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow" />
+                      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape" />
+                    </filter>
+                    <filter id="music-eye-glow-right" x="108" y="24" width="64" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                      <feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow" />
+                      <feOffset />
+                      <feGaussianBlur stdDeviation="6" />
+                      <feComposite in2="hardAlpha" operator="out" />
+                      <feColorMatrix type="matrix" values="0 0 0 0 0.964706 0 0 0 0 0.937255 0 0 0 0 0.901961 0 0 0 0.7 0" />
+                      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow" />
+                      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape" />
+                    </filter>
+                  </defs>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
 
         <p class="main-page__title">Alien Character</p>
 
